@@ -2,7 +2,7 @@
 #include "/usr/share/X11/app-defaults/UXTerm-color"
 #include "/usr/share/X11/app-defaults/XCalc-color"
 #include "/usr/share/X11/app-defaults/XClock-grandfather"
-! #include "/usr/share/X11/app-defaults/Xmag"
+#include "/usr/share/X11/app-defaults/Xmag"
 #include "/usr/share/X11/app-defaults/XFontSel"
 
 ! Glob/
@@ -77,10 +77,11 @@ xterm_dark.ttyModes: erase ^?
 !xterm_dark.vt100.faceName: IBM Plex Mono:style=Regular:antialias=true
 !xterm_dark.vt100.faceName: JetBrains Mono:style=Bold:antialias=true
 !xterm_dark.vt100.faceName: Noto Sans Mono:style=Medium:antialias=true
+!xterm_dark.vt100.faceName: Terminus:style=Regular:antialias=true
 xterm_dark.vt100.faceName: Adwaita Mono:style=Regular:antialias=true
 !xterm_dark.vt100.faceName: Cascadia Code:style=Regular:antialias=true
 !xterm_dark.vt100.faceName: Ubuntu Mono:style=Regular:antialias=true
-xterm_dark.vt100.faceSize: 9
+xterm_dark.vt100.faceSize: 10
 xterm_dark.vt100.utf8: 1
 xterm_dark.vt100.utf8Title: true
 xterm_dark.vt100.forceBoxChars: true
@@ -127,6 +128,7 @@ xterm_dark.vt100.translations: #override \
 xterm_dark.vt100.cursorColor: .XtDefaultForeground
 xterm_dark.vt100.dynamicColors: true
 xterm_dark.vt100.highlightColorMode: true
+xterm_dark.vt100.highlightReverse: false
 xterm_dark.vt100.alwaysHighlight: true
 xterm_dark.vt100.cursorBlink: true
 ! nenhuma borda interna
@@ -219,9 +221,8 @@ xterm_dark.vt100.visualBellLine: true
 ! Classic Cyan – Alta legibilidade em combinações de cores (xterm)
 xterm_dark.vt100.background:         #0d1117
 xterm_dark.vt100.foreground:         #e6edf3
-!xterm_dark.vt100.cursorColor:        #22d3ee
-xterm_dark.vt100.highlightColor:     #1c3a4a
-xterm_dark.vt100.highlightTextColor: #ffffff
+xterm_dark.vt100.highlightColor:     #ffff00
+xterm_dark.vt100.highlightTextColor: #ff00ff
 xterm_dark.vt100.boldColors:         true
 
 xterm_dark.vt100.color0:  #010409
@@ -253,7 +254,7 @@ xterm_light.ttyModes: erase ^?
 !xterm_light.vt100.faceName: IBM Plex Mono:style=Regular:antialias=true
 !xterm_light.vt100.faceName: Hack:style=Medium:antialias=true
 xterm_light.vt100.faceName: Adwaita Mono:style=Regular:antialias=true
-xterm_light.vt100.faceSize: 9
+xterm_light.vt100.faceSize: 10
 xterm_light.vt100.utf8: 1
 xterm_light.vt100.utf8Title: true
 xterm_light.vt100.forceBoxChars: true
@@ -300,6 +301,7 @@ xterm_light.vt100.translations: #override \
 xterm_light.vt100.cursorColor: .XtDefaultForeground
 xterm_light.vt100.dynamicColors: true
 xterm_light.vt100.highlightColorMode: true
+xterm_light.vt100.highlightReverse: false
 xterm_light.vt100.alwaysHighlight: true
 xterm_light.vt100.cursorBlink: true
 xterm_light.vt100.internalBorder: 0
@@ -343,7 +345,8 @@ xterm_light.vt100.background:         #ffffff
 xterm_light.vt100.foreground:         #000000
 !xterm_light.vt100.cursorColor:        #0000ff
 !xterm_light.vt100.highlightColor:     #cccccc
-xterm_light.vt100.highlightTextColor: #ccff99
+xterm_light.vt100.highlightColor:     #ffff00
+xterm_light.vt100.highlightTextColor: #ff00ff
 xterm_light.vt100.boldColors:         true
 
 xterm_light.vt100.color0:  #000000
