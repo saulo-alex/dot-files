@@ -13,6 +13,7 @@ call plug#begin('~/.vim/plugged')
     Plug 'tpope/vim-fugitive'
     Plug 'ap/vim-css-color'
     Plug 'yegappan/lsp'
+    Plug 'drmikehenry/vim-fontsize'
     "Plug 'github/copilot.vim
     "Plug 'dense-analysis/ale'
     " Temas
@@ -306,7 +307,15 @@ augroup END
 
 " isso aqui é um bug!
 let g:colorscheme = "default"
-if $TERM_COLORSCHEME == 'light' || (strftime('H') > 5 && strftime('H') < 18)
+let s:current_hour = strftime('H')
+if has('gui_running')
+    if s:current_hour > 5 && s:current_hour < 18
+        set background=light
+    else
+        set background=light
+    endif
+    colorscheme retrobox
+elseif $TERM_COLORSCHEME == 'light' || s:current_hour > 5 && s:current_hour < 18
     colorscheme xcodelighthc
     " hi Normal guibg=NONE
 else
