@@ -11,7 +11,10 @@ call plug#begin('~/.vim/plugged')
     Plug 'alvan/vim-closetag'
     Plug 'tpope/vim-surround'
     Plug 'tpope/vim-fugitive'
-    Plug 'ap/vim-css-color'
+    "Plug 'ap/vim-css-color'
+    " o vim-hexokinase é infinitamente melhor que vim-css-color para mostrar uma prévia de cores
+    " precisa do go na máquina!
+    Plug 'rrethy/vim-hexokinase', { 'do': 'make hexokinase' }
     Plug 'yegappan/lsp'
     Plug 'drmikehenry/vim-fontsize'
     "Plug 'github/copilot.vim
